@@ -20,7 +20,7 @@ const vansh = {
 
 <br><br>
 
-C • C++ • Python • Git • GitHub
+C • C++ • Python • JavaScript • Git • GitHub
 
 </div>
 
