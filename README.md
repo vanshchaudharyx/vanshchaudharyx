@@ -16,8 +16,7 @@ const vansh = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,javascript,nodejs,express,mysql,git,github&perline=6" />
-
+<img src="https://skillicons.dev/icons?i=c,cpp,python,javascript,nodejs,express,mysql,git,github&perline=9" />
 <br><br>
 
 C • C++ • Python • JavaScript • Node.js • Express.js • SQL • Git • GitHub
