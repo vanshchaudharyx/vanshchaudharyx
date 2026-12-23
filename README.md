@@ -22,5 +22,3 @@ const vansh = {
 C • C++ • Python • JavaScript • Node.js • Express.js • SQL • Git • GitHub
 
 </div>
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=vanshchaudharyx&layout=pie)](https://github.com/vanshchaudharyx/github-readme-stats)
