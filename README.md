@@ -22,3 +22,5 @@ const vansh = {
 C • C++ • Python • JavaScript • Node.js • Express.js • SQL • Git • GitHub
 
 </div>
+
+[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=vanshchaudharyz)](https://github.com/vanshchaudharyz/github-readme-stats)
