@@ -23,4 +23,3 @@ C • C++ • Python • JavaScript • Node.js • Express.js • SQL • Git �
 
 </div>
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=vanshchaudharyx)](https://github.com/vanshchaudharyx/github-readme-stats&hide=contribs,prs)
