@@ -22,7 +22,5 @@ const vansh = {
 C • C++ • Python • JavaScript • Node.js • Express.js • SQL • Git • GitHub
 
 </div>
-### Tech stack
 
-<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/stack.png"><img src="./assets/stack.gif" width="100%" alt="C++, Python, JavaScript, Node.js, FastAPI, MongoDB, SQL and Git"></picture></p>
 
